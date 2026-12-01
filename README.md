@@ -44,7 +44,9 @@ In review:
 - [happy-dom #2569](https://github.com/capricorn86/happy-dom/pull/2569): line breaks and tabs inside pseudo selector arguments
 
 Own: [mcp-commerce-evals](https://github.com/Vladimir-Pirotskiy/mcp-commerce-evals), evals for AI
-shopping assistants over MCP (Rust, axum).
+shopping assistants over MCP (Rust, axum);
+[smart-room](https://github.com/Vladimir-Pirotskiy/smart-room), a macOS app for the lights of one room
+with a Spotify scene synced to the beat (Swift, SwiftUI).
 
 #### How I work with AI agents
 
